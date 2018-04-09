@@ -1,10 +1,10 @@
-# User Guide
+# 用户指南
 
-The Guava project contains several of Google's core libraries that we rely on in our Java-based projects: collections, caching, primitives support, concurrency libraries, common annotations, string processing, I/O, and so forth.  Each of these tools really do get used every day by Googlers, in production services.
+Guava 是 Google 提供的一组 Java 核心类库，包括新的集合框架(比如 multimap 和 multiset), 不可变集合 (immutable collections), 图形库(graph library), 函数 (functional types), 内存中缓存技术(in-memory cache), 以及用于并发的 API, I/O, 哈希算法(hashing), 原语(primitives), 反射(reflection), 字符串处理(string processing)，以后还会有更多! 这里的每个工具类都能被每个 Google 的开发者在他们的工作成果中被使用到.
 
-But trawling through Javadoc isn't always the most effective way to learn how to make best use of a library.  Here, we try to provide readable and pleasant explanations of some of the most popular and most powerful features of Guava.
+但是仅仅浏览 Javadoc 并不是学习使用一个库的最佳方式. 所以, 我们在这里为 Guava 中那些最流行的、最有用的特性尝试着提供了一个易读、简明的学习指南.
 
-_This wiki is a work in progress, and parts of it may still be under construction._
+_这个项目我们还在继续的推进, 所以 wiki 中的一部分内容我们还在建设当中._
 
   * Basic utilities: Make using the Java language more pleasant.
     * [[Using and avoiding null|UsingAndAvoidingNullExplained]]: `null` can be ambiguous, can cause confusing errors, and is sometimes just plain unpleasant.  Many Guava utilities reject and fail fast on nulls, rather than accepting them blindly.
